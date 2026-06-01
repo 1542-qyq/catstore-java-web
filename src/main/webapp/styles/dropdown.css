@@ -1,0 +1,55 @@
+@charset "UTF-8";
+* {
+	margin: 0px;
+	padding: 0px;
+	color: inherit; /* 新增：统一继承颜色 */
+}
+
+ul { 
+	list-style: none;
+	background: black;
+	text-align: end;
+}
+
+ul li {
+	display: inline-block;
+	position: relative;
+}
+
+ul li a{
+	color: white;         /*字体颜色*/
+	background: black;
+	display: block;
+	padding: 15px 35px;   /* 内边距 */
+	text-decoration: none;
+	font-size: 18px;    /* 主菜单文字大小 */
+	font-weight: bold;
+	text-align: center;
+}
+
+.dropdown {
+	text-align: center;
+	color: rgb(255, 255, 255);
+	width: 150px;
+	padding: 15px;
+	background: black;
+	position: absolute;
+	z-index: 1;
+	border-bottom-left-radius: 10px;
+	top: 54px;
+	right: 0px;
+	font-size: 14px;
+	display: none;
+}
+
+ul li a:hover {    /*鼠标悬停*/
+	color:rgb(255, 128, 128);
+}
+
+ul li:hover ul.dropdown {
+	display: block;
+}
+
+#active {
+	color:rgb(255, 128, 128);
+}
